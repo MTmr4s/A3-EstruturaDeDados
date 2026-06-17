@@ -1,0 +1,26 @@
+11
+PedroFernandes
+JoanaTimoteo
+FranciscoPauloDeOliveira
+HerculanoDeMelo
+AmaroCavalcante
+JoaoGama
+HiginoRoberto
+AnaReinaldo
+PorfiroGabrielDosAnjos
+AntonioMartins
+JoseVicente
+13
+PedroFernandes FranciscoPauloDeOliveira 3.6
+PedroFernandes HerculanoDeMelo 14.5
+FranciscoPauloDeOliveira HerculanoDeMelo 11.4
+FranciscoPauloDeOliveira JoaoGama 14.7
+JoanaTimoteo AmaroCavalcante 2.9
+AmaroCavalcante JoaoGama 5.7
+AmaroCavalcante AnaReinaldo 5.7
+AnaReinaldo PorfiroGabrielDosAnjos 13.6
+JoaoGama PorfiroGabrielDosAnjos 7.6
+HiginoRoberto PorfiroGabrielDosAnjos 1.5
+HiginoRoberto AntonioMartins 10.4
+PorfiroGabrielDosAnjos AntonioMartins 7.9
+AntonioMartins JoseVicente 12.9
